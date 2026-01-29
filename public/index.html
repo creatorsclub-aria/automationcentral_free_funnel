@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutomationCentral.online - Free Starter Kit</title>
+  <meta name="description" content="Ship your first automation funnel in a single afternoon. Get the landing page + download flow and the Starter Kit PDF.">
+  <meta property="og:title" content="AutomationCentral.online - Free Starter Kit">
+  <meta property="og:description" content="Landing page + download flow + Starter Kit PDF. Built for Cloudflare Pages.">
+  <meta property="og:image" content="/assets/og.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <b>AutomationCentral</b>
+          <div class="micro">automationcentral.online</div>
+        </div>
+      </div>
+      <div class="nav">
+        <a href="#what">What you get</a>
+        <a href="#faq">FAQ</a>
+        <a href="/privacy/">Privacy</a>
+      </div>
+    </div>
+
+    <div class="hero">
+      <div class="heroGrid">
+        <div class="card">
+          <div class="cardInner">
+            <div class="kicker">
+              <span class="pill">Landing Page</span>
+              <span class="pill warm">Download Page</span>
+              <span class="pill gold">PDF Kit</span>
+            </div>
+
+            <h1>Ship your first automation funnel in a single afternoon.</h1>
+            <p class="subhead">
+              Get the exact landing page + secure download flow we use, plus a Starter Kit PDF and copy pack.
+              Built to run under AutomationCentral.online using Cloudflare Pages + KV + R2.
+            </p>
+
+            <ul class="bullets">
+              <li><span class="dot" aria-hidden="true"></span><span>Lead capture stored in KV with timestamp.</span></li>
+              <li><span class="dot" aria-hidden="true"></span><span>Secure file delivery from private R2 (no public link to leak).</span></li>
+              <li><span class="dot" aria-hidden="true"></span><span>Swap the lead magnet later without rebuilding the funnel.</span></li>
+            </ul>
+
+            <div id="what" class="section">
+              <h2>What you get</h2>
+              <div class="grid3">
+                <div class="mini">
+                  <b>Pages Site</b>
+                  <p>Dark-theme landing and download pages with social preview support.</p>
+                </div>
+                <div class="mini">
+                  <b>API Functions</b>
+                  <p>Lead capture endpoint and secure download endpoint.</p>
+                </div>
+                <div class="mini">
+                  <b>Starter Kit</b>
+                  <p>PDF playbook + copy pack. Rebrandable and reusable.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="section">
+              <h2>Get the Free Kit</h2>
+              <form id="leadForm" class="form" autocomplete="on">
+                <div class="row2">
+                  <input id="first" name="first" placeholder="First name (optional)" maxlength="60">
+                  <select id="role" name="role" aria-label="Role">
+                    <option value="creator">Creator / Content</option>
+                    <option value="agency">Agency / Services</option>
+                    <option value="dev">Builder / Developer</option>
+                    <option value="business">Local Business</option>
+                  </select>
+                </div>
+                <input id="email" name="email" type="email" placeholder="Email address" required>
+                <button type="submit">Get the Free Kit</button>
+                <div class="micro">No spam. One email with the download, then you decide if you want more.</div>
+                <div id="status" class="status" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="cardInner">
+            <div class="note">
+              <b>Reality check:</b> Most funnels fail because they are vague or bloated. This kit stays tight: capture email, deliver file, log lead.
+            </div>
+
+            <div class="section">
+              <h2>Use cases</h2>
+              <div class="grid3">
+                <div class="mini">
+                  <b>Automation offers</b>
+                  <p>Deliver a starter pack, then book consults with the follow-up sequence.</p>
+                </div>
+                <div class="mini">
+                  <b>Software tools</b>
+                  <p>Offer a quickstart kit that turns into onboarding.</p>
+                </div>
+                <div class="mini">
+                  <b>Creator products</b>
+                  <p>Swap the file for any guide, prompts, or templates.</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="faq" class="section">
+              <h2>FAQ</h2>
+              <div class="faq">
+                <details>
+                  <summary>Do I need a third-party form tool?</summary>
+                  <p>No. Leads are stored in Cloudflare KV. If you want auto-email delivery, add it later.</p>
+                </details>
+                <details>
+                  <summary>Is the download link public?</summary>
+                  <p>No. The file is stored privately in R2 and streamed only after token verification.</p>
+                </details>
+                <details>
+                  <summary>Can I change the lead magnet later?</summary>
+                  <p>Yes. Upload a new file to R2 and keep the same funnel.</p>
+                </details>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>© <span id="y"></span> AutomationCentral.online</div>
+      <div class="nav">
+        <a href="/privacy/">Privacy</a>
+        <a href="mailto:hello@automationcentral.online">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>
